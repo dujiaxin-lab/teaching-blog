@@ -1,3 +1,12 @@
+---
+layout: post
+title: When AI Can Solve the Problem, What Should We Teach?
+permalink: /when-ai-can-solve-the-problem/
+topic: ai
+description: How AI is reshaping what we teach, how we assess learning, and the role of discovery in higher education.
+keywords: artificial intelligence education teaching learning assessment data science higher education
+---
+
 # When AI Can Solve the Problem, What Should We Teach?
 
 *Jiaxin Du · November 30, 2026*
